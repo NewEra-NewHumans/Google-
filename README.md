@@ -30,13 +30,13 @@
 
 ### 1. 环境准备
 
-- Node.js 20+
+- Node.js 22+（或 20.19+）
 - npm 10+
 
 ### 2. 安装依赖与环境变量
 
 ```bash
-npm install
+npm install --legacy-peer-deps
 cp .env.example .env
 ```
 
