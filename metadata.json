@@ -1,0 +1,6 @@
+{
+  "name": "Google表格全能学院",
+  "description": "从零基础到自动化办公系统开发专家 — 涵盖Google表格、函数公式、Apps Script、AppSheet、Google Forms、数据分析与AI智能老师的中文在线教育平台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
