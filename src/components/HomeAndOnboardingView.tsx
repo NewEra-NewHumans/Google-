@@ -87,7 +87,7 @@ export const HomeAndOnboardingView: React.FC<HomeAndOnboardingViewProps> = ({
 
           <div className="lg:col-span-5 relative min-h-[220px] bg-slate-100">
             <img
-              src="/src/assets/images/hero_academy_workspace_1796907626685.jpg"
+              src={`${import.meta.env.BASE_URL}src/assets/images/hero_academy_workspace_1796907626685.jpg`}
               alt="云表学院云端工作台视觉图"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover"
@@ -319,7 +319,7 @@ export const HomeAndOnboardingView: React.FC<HomeAndOnboardingViewProps> = ({
             <div>
               <div className="flex items-center gap-4">
                 <img
-                  src="/src/assets/images/avatar_instructor_lead_1796907625731.jpg"
+                  src={`${import.meta.env.BASE_URL}src/assets/images/avatar_instructor_lead_1796907625731.jpg`}
                   alt="学院首席架构导师头像"
                   referrerPolicy="no-referrer"
                   className="w-16 h-16 rounded-xl object-cover border border-slate-200 shrink-0"
@@ -505,7 +505,7 @@ export const HomeAndOnboardingView: React.FC<HomeAndOnboardingViewProps> = ({
         </div>
         <div className="lg:col-span-5 min-h-[190px] bg-slate-100">
           <img
-            src="/src/assets/images/stage_automation_blueprint_1796907626902.jpg"
+            src={`${import.meta.env.BASE_URL}src/assets/images/stage_automation_blueprint_1796907626902.jpg`}
             alt="Google Workspace自动化体系架构图"
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover"

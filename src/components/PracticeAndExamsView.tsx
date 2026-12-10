@@ -467,7 +467,7 @@ export const PracticeAndExamsView: React.FC<PracticeAndExamsViewProps> = ({
             {examSubmitted.passed && (
               <div className="md:col-span-4 rounded-xl overflow-hidden border border-slate-200">
                 <img
-                  src="/src/assets/images/badge_master_certificate_1796907625868.jpg"
+                  src={`${import.meta.env.BASE_URL}src/assets/images/badge_master_certificate_1796907625868.jpg`}
                   alt="认证电子证书徽章"
                   referrerPolicy="no-referrer"
                   className="w-full h-36 object-cover"

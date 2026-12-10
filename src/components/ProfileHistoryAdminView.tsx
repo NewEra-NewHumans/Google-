@@ -266,7 +266,7 @@ export const ProfileHistoryAdminView: React.FC<ProfileHistoryAdminViewProps> = (
               {state.certificates.map((cert) => (
                 <div key={cert.id} className="border border-slate-200 rounded-xl p-4 flex items-center gap-4">
                   <img
-                    src="/src/assets/images/badge_master_certificate_1796907625868.jpg"
+                    src={`${import.meta.env.BASE_URL}src/assets/images/badge_master_certificate_1796907625868.jpg`}
                     alt={cert.title}
                     referrerPolicy="no-referrer"
                     className="w-20 h-16 rounded-lg object-cover border border-slate-200 shrink-0"
